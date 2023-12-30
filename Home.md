@@ -1,5 +1,5 @@
 # Error-Codes
-The Error codes 600 - 610 are reserved for the JavaLogger and should therefore not be used in your own application to avoid confusion.
+The Error codes 600 - 609 are reserved for the JavaLogger and should therefore not be used in your own application to avoid confusion.
 
 ### 600
 - Description: This error indicates that a log-entry could not be written to the .log-file.
